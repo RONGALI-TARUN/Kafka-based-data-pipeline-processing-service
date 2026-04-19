@@ -1,0 +1,7 @@
+services:
+  kafka-pipeline:
+    build: .
+    volumes:
+      - ./tmp:/app/tmp
+    ports:
+      - "9092:9092"
